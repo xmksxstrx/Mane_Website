@@ -359,12 +359,26 @@ Theodor Triebenbacherstraße 16<br>
 <h3>Route planen</h3>
 <iframe src="https://www.google.com/maps?q=Theodor+Triebenbacherstraße+16+Velden&output=embed"></iframe>
 <h3>Kontaktformular</h3>
-<form action="mailto:elektro-kammhuber@gmx.net" method="post" enctype="text/plain">
-<input type="text" name="Name" placeholder="Ihr Name" required>
-<input type="email" name="Email" placeholder="Ihre E-Mail" required>
-<textarea name="Nachricht" rows="5" placeholder="Ihre Nachricht" required></textarea>
+<p>Nach dem Klick auf &bdquo;Nachricht senden&ldquo; &ouml;ffnet sich automatisch Ihr E-Mail-Programm (z.&nbsp;B. Outlook, Apple Mail, Thunderbird) mit einer vorbereiteten E-Mail an uns. Sie m&uuml;ssen sie dort nur noch absenden.</p>
+<form id="kontaktformular" onsubmit="return sendeEmail(event)">
+<input type="text" id="name" name="Name" placeholder="Ihr Name" required>
+<input type="email" id="email" name="Email" placeholder="Ihre E-Mail" required>
+<textarea id="nachricht" name="Nachricht" rows="5" placeholder="Ihre Nachricht" required></textarea>
 <button type="submit">Nachricht senden</button>
 </form>
+<p style="margin-top:12px; font-size:0.95rem;">Funktioniert das nicht? Dann schreiben Sie uns direkt an: <a href="mailto:elektro-kammhuber@gmx.net?subject=Anfrage%20%C3%BCber%20die%20Website" style="color:#0b3d91; font-weight:bold;">elektro-kammhuber@gmx.net</a></p>
+<script>
+function sendeEmail(event) {
+  event.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var email = document.getElementById('email').value.trim();
+  var nachricht = document.getElementById('nachricht').value.trim();
+  var betreff = encodeURIComponent('Anfrage von ' + name + ' \u00fcber die Website');
+  var text = encodeURIComponent('Name: ' + name + '\nE-Mail: ' + email + '\n\nNachricht:\n' + nachricht);
+  window.location.href = 'mailto:elektro-kammhuber@gmx.net?subject=' + betreff + '&body=' + text;
+  return false;
+}
+</script>
 </div>
 </section>
 
@@ -390,5 +404,5 @@ Mitglied der Elektroinnung Landshut
 <p>&copy; 2026 Elektroinstallation Manfred Kammhuber · Meisterbetrieb in Velden/Vils</p>
 </footer>
 
-<script>window.__CF$cv$params={r:'a57f73919aa93057',t:'MTc5NDI1NDkyNw==',u:'01a1c1ed785471c4a851e46bccd937f1',ut:'tdDtk6s9ZTvY5PWLH34G_GTeNxyHzlaYDZ1cQCIuc9I-1794254927-1.2.1.1-fAcCIPfn1m6ODTRLCt7JSeiH2kmKC5sJhcile7V7bv19EV2ooybiC7Rk3oiwnjEirdf0A050yuLon33Uu7bbrDuBrEiQBsH03jAD_A3m7fQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a57f73919aa93057',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script><script>window.__CF$cv$params={r:'a6337c9a1894354c',t:'MTc5NjE0MjczNA==',u:'01a232731dcf72d5966d8983ccce26b7',ut:'mc9brAgaoXxwOvb6psXJUeKF00eZ97nBdUhKHewe1vc-1796142734-1.2.1.1-hobcyUWcTU5uzmrkrnppECTOhbBFcWOZjMGxbjb_Q5rYh823ZeioK51NM0n_2CAhYiUxwYWAssIkfF1Ea4hzrFku5WvGe5znkphXI2ZZ66E',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6337c9a1894354c',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a57f73919aa93057',t:'MTc5NDI1NDkyNw==',u:'01a1c1ed785471c4a851e46bccd937f1',ut:'tdDtk6s9ZTvY5PWLH34G_GTeNxyHzlaYDZ1cQCIuc9I-1794254927-1.2.1.1-fAcCIPfn1m6ODTRLCt7JSeiH2kmKC5sJhcile7V7bv19EV2ooybiC7Rk3oiwnjEirdf0A050yuLon33Uu7bbrDuBrEiQBsH03jAD_A3m7fQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a57f73919aa93057',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script><script>window.__CF$cv$params={r:'a6337c9a1894354c',t:'MTc5NjE0MjczNA==',u:'01a232731dcf72d5966d8983ccce26b7',ut:'mc9brAgaoXxwOvb6psXJUeKF00eZ97nBdUhKHewe1vc-1796142734-1.2.1.1-hobcyUWcTU5uzmrkrnppECTOhbBFcWOZjMGxbjb_Q5rYh823ZeioK51NM0n_2CAhYiUxwYWAssIkfF1Ea4hzrFku5WvGe5znkphXI2ZZ66E',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6337c9a1894354c',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script><script>window.__CF$cv$params={r:'a65c5129af269240',t:'MTc5NjU3MDg3MQ==',u:'01a24bf7f77172eab4475b688510f419',ut:'Cl1ZqED-MkyGzAjhqNIxdzXFasFUT_GG6F3i736TR5fnEnqAfnBeKc0tGZlPWz33rSXIC-kcr_hB5c5t6Of2IrXoJeOP2zaGyCUYVrZoCNde9pgiZ7QQfF-0we_zMP-ejWckePBFlA9TyIAZlOosho6Hj4-S2AXWm501l-a2cV-EuIVaqoYa9hD8AqStQqPB8g',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a65c5129af269240',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
